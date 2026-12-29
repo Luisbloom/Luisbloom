@@ -1,78 +1,26 @@
-<div align="center">
+<a href="https://lmpablos.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="img/portada-fija.webp" />
+    <img src="img/portada.webp" width="100%" alt="Luis Miguel, en letras 3D, con un objeto de cada proyecto: un kart, un balón, un paso de Semana Santa, un neumático, una linterna y dos móviles" />
+  </picture>
+</a>
 
-<img src="https://lmpablos.pages.dev/avatar.png" width="110" style="border-radius:50%" alt="Luis Miguel" />
+<h2 align="center">Juegos, apps y herramientas</h2>
 
-<h1>Luis Miguel Pablos Orge</h1>
+<p align="center">Estudio 2.º de DAM en Jerez de la Frontera y aprendo construyendo.<br />Unas cosas por mi cuenta, otras en equipo, y muchas con ayuda de IA.</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1200&color=A855F7&center=true&vCenter=true&width=400&lines=Python+%26+Docker+dev;Java+%26+C%23+builder;Future+Full+Stack+dev)](https://luisbloom.github.io)
+<p align="center"><strong><a href="https://lmpablos.com">Entra en lmpablos.com</a></strong></p>
 
-</div>
+<a href="https://lmpablos.com/#studios"><img src="img/studios.webp" width="100%" alt="Jartiland Studios: un grupo de amigos, la Semana Santa y Minecraft. Trabajo en equipo." /></a>
+<p align="center">
+  <a href="https://lmpablos.com/#squadra"><img src="img/squadra.webp" width="49%" alt="Squadra: tu equipo de fútbol sala, en una app" /></a>
+  <a href="https://lmpablos.com/#kart"><img src="img/kart.webp" width="49%" alt="Kart GP: un campeonato de karting dentro de Minecraft. En desarrollo." /></a>
+  <a href="https://lmpablos.com/#fuga"><img src="img/fuga.webp" width="49%" alt="Fuga del Valle Nevado: encerrado en el instituto, y no estás solo" /></a>
+  <a href="https://lmpablos.com/#pitwall"><img src="img/pitwall.webp" width="49%" alt="PitWall: un futuro muro de boxes para F1 25" /></a>
+</p>
 
----
+<p align="center">Código a la vista: <a href="https://github.com/Luisbloom/Squadra">Squadra</a>, <a href="https://github.com/Luisbloom/pitwall">PitWall</a> y <a href="https://github.com/Luisbloom/F1-Live-Timing">F1 Live Timing</a></p>
 
-### About me
+<img src="img/tecnologias.svg" width="100%" alt="Java, C#, Unity, Python, Flutter, Supabase, React, Electron, SQL y Blender" />
 
-I'm a DAM student from Jerez de la Frontera who learns best by building things. Most of my work is backend with Python and FastAPI, plus Java and C# for games and Minecraft mods. Lately I'm exploring how to build useful tools with AI.
-
-- 🎓 DAM student @ [**CITED**](https://cited.es) · 2nd year · 1st year avg **8.75 / 10**
-- 🧑‍💻 DAM internship @ [**Inferencia Integral**](https://inferencia.es) · Jan – Jun 2026 · worked on [Archivazo](https://archivazo.com)
-- 🌐 Team web projects at CITED · [evaonso.com](https://evaonso.com) · [jerezfusión.com](https://jerezfusion.com)
-- 🎮 Developer @ [**Jartiland Studios**](https://jartiland.es) · web, Minecraft plugins & mods, Unity game · team
-- 🚀 Currently building [**PitWall**](https://github.com/Luisbloom/pitwall) — F1 25 telemetry desktop app · early stage
-- 🤖 Learning to build with AI & agents · 🔐 cybersecurity basics · BIG school certified
-- 🏎️ Big F1 fan · 🎮 into games and Minecraft modding
-- 📍 Jerez de la Frontera, Cádiz · Spain
-- 📫 Open to junior / internship opportunities
-
----
-
-### Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Tools & Infra**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
----
-
-### Featured Projects
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [**Jartiland Studios**](https://jartiland.es) | Minecraft gaming studio · web, plugins & mods · team | Java · C# · React |
-| [**Jerez Fusión**](https://jerezfusion.com) | Gastronomic events web platform · team | Python · FastAPI · MySQL |
-| [**Archivazo**](https://archivazo.com) | Document management system · internship @ Inferencia | Python · FastAPI · MongoDB |
-| [**PitWall**](https://github.com/Luisbloom/pitwall) | F1 25 telemetry & race engineering desktop app · early stage | C++ · React |
-| [**Eva Onso**](https://evaonso.com) | Client professional website · team | HTML · CSS · JS |
-
----
-
-### GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Luisbloom&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&cache_seconds=3600)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Luisbloom&layout=compact&theme=midnight-purple&hide_border=true&langs_count=6&cache_seconds=3600)
-
-</div>
-
----
-
-<div align="center">
-<sub>Built with care from Jerez de la Frontera 🌊</sub>
-</div>
+<p align="center"><a href="https://www.linkedin.com/in/luis-miguel-pablos-orge-239260388/">LinkedIn</a> &nbsp; <a href="https://x.com/Luis26099330">X</a> &nbsp; <a href="https://www.instagram.com/luism.pablos06/">Instagram</a></p>
